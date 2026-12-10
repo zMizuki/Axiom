@@ -16,4 +16,6 @@ class NetworkSettingsPacket implements Packet{
     public bool $enableClientThrottling;
     public int $clientThrottleThreshold;
     public float $clientThrottleScalar;
+    /** 1.26.70: SCTP recovery profile (byte). */
+    public int $recoveryProfile = 0;
 }

@@ -18,6 +18,8 @@ class TextPacket implements Packet{
     public string $message = "";
     /** @var string[] */
     public array $parameters = [];
+    /** 1.26.70: queue the message for the client instead of showing it immediately. */
+    public bool $queue = false;
     public string $xboxUserId = "";
     public string $platformChatId = "";
     public ?string $filteredMessage = null;
